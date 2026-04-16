@@ -18,7 +18,6 @@ def upload_image():
         result = predict_image(file_path)
         label.config(text="Prediction: " + result)
 
-# Create window
 root = tk.Tk()
 root.title("Crop Disease Detection")
 root.geometry("400x450")
@@ -35,5 +34,4 @@ panel.pack()
 label = tk.Label(root, text="", font=("Arial", 14))
 label.pack(pady=20)
 
-# VERY IMPORTANT (this was likely missing)
 root.mainloop()
